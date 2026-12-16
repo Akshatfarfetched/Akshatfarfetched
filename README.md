@@ -22,15 +22,7 @@ Profile views
 
 🛠️ Tech Stack
 
-NestJS Fastify Node.js React MongoDB PostgreSQL JavaScript Docker
-
-📂 Featured Projects
-
-Chisto: MERN food delivery platform
-Adhikar: AI-powered government benefits discovery and disbursement-assurance platform
-CarRental Cabs: MERN ride-hailing app with Gemini AI, Socket.IO and Docker
-BackupOS: full-stack database backup management platform with a dark terminal aesthetic
-📊 GitHub Stats
+NestJS Fastify 
 
 <div align="center">
 
